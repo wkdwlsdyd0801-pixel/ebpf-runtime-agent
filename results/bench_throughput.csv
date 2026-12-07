@@ -1,0 +1,4 @@
+profile,events,parse_events_per_s,detect_events_per_s,total_events_per_s,detect_us_per_event,peak_heap_mib,alerts,procs_tracked,procs_evicted,files_tracked,files_evicted,alerts_suppressed,python
+normal,200000,101833,431524,82390,2.32,2.8,11240,114,0,64,0,0,3.13.18
+flood,200000,104597,258940,74502,3.86,4.22,7836,4096,163366,1024,53859,0,3.13.18
+alerting,100000,106547,798544,94005,1.25,0.02,64,1,0,0,0,99935,3.13.18

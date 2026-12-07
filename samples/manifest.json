@@ -1,0 +1,112 @@
+{
+  "attack_drop_exec.jsonl": {
+    "expect": [
+      "RT101"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "attack_ptrace.jsonl": {
+    "expect": [
+      "RT004"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "attack_revshell_bash.jsonl": {
+    "expect": [
+      "RT102"
+    ],
+    "lab_nets": [
+      "127.0.0.1/32"
+    ],
+    "label": "attack"
+  },
+  "attack_revshell_exec.jsonl": {
+    "expect": [
+      "RT102"
+    ],
+    "lab_nets": [
+      "127.0.0.1/32"
+    ],
+    "label": "attack"
+  },
+  "attack_sa_token.jsonl": {
+    "expect": [
+      "RT002"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "attack_service_shell.jsonl": {
+    "expect": [
+      "RT103"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "attack_setuid.jsonl": {
+    "expect": [
+      "RT005"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "attack_shadow.jsonl": {
+    "expect": [
+      "RT001"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "attack_ssh_key.jsonl": {
+    "expect": [
+      "RT003"
+    ],
+    "lab_nets": [],
+    "label": "attack"
+  },
+  "benign_build_in_tmp.jsonl": {
+    "expect": [
+      "RT101"
+    ],
+    "known_fp": true,
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_config_reads.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_debug_traceme.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_local_socket_shell.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_session.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_setuid_self.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_shell_pipeline.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  },
+  "benign_tmp_scratch.jsonl": {
+    "expect": [],
+    "lab_nets": [],
+    "label": "benign"
+  }
+}

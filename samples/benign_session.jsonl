@@ -1,0 +1,8 @@
+# Hand-written sample trace (benign shell session) used by tests and the README.
+{"ts_ns": 1000000, "kind": "exec", "pid": 4100, "ppid": 1, "uid": 1000, "comm": "bash", "path": "/usr/bin/bash"}
+{"ts_ns": 1200000, "kind": "exec", "pid": 4101, "ppid": 4100, "uid": 1000, "comm": "ls", "path": "/usr/bin/ls"}
+{"ts_ns": 1250000, "kind": "open", "pid": 4101, "ppid": 4100, "uid": 1000, "comm": "ls", "path": "/etc/ld.so.cache", "arg": 524288}
+{"ts_ns": 1400000, "kind": "exit", "pid": 4101, "ppid": 4100, "uid": 1000, "comm": "ls", "arg": 0}
+{"ts_ns": 2000000, "kind": "exec", "pid": 4102, "ppid": 4100, "uid": 1000, "comm": "curl", "path": "/usr/bin/curl"}
+{"ts_ns": 2100000, "kind": "connect", "pid": 4102, "ppid": 4100, "uid": 1000, "comm": "curl", "family": "inet", "daddr": "93.184.215.14", "dport": 443}
+{"ts_ns": 2900000, "kind": "exit", "pid": 4102, "ppid": 4100, "uid": 1000, "comm": "curl", "arg": 0}

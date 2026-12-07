@@ -1,0 +1,14 @@
+# attack scenario 'service_shell' (expect RT103); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 439, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 439, "ppid": 0, "ts_ns": 1000971079, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 439, "ppid": 0, "ts_ns": 1009356976, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 439, "ppid": 0, "ts_ns": 1070873976, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 439, "ppid": 0, "ts_ns": 1082998991, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 439, "ppid": 0, "ts_ns": 1085880995, "uid": 65534}
+{"comm": "gunicorn", "kind": "exec", "path": "/opt/rtagent/build/scenario-bin/gunicorn", "pid": 440, "ppid": 439, "ts_ns": 1117707014, "uid": 65534}
+{"arg": 524288, "comm": "gunicorn", "kind": "open", "path": "/etc/ld.so.cache", "pid": 440, "ppid": 439, "ts_ns": 1118469954, "uid": 65534}
+{"comm": "sh", "kind": "exec", "path": "/bin/sh", "pid": 441, "ppid": 440, "ts_ns": 1121390104, "uid": 65534}
+{"arg": 524288, "comm": "sh", "kind": "open", "path": "/etc/ld.so.cache", "pid": 441, "ppid": 440, "ts_ns": 1122112989, "uid": 65534}
+{"comm": "sh", "kind": "exit", "pid": 441, "ppid": 440, "ts_ns": 1124907017, "uid": 65534}
+{"comm": "gunicorn", "kind": "exit", "pid": 440, "ppid": 439, "ts_ns": 1125345945, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 439, "ppid": 0, "ts_ns": 1131281137, "uid": 65534}

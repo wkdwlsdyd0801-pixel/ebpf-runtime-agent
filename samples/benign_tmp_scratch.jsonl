@@ -1,0 +1,13 @@
+# benign look-alike 'tmp_scratch'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 450, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 450, "ppid": 0, "ts_ns": 1000961065, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 450, "ppid": 0, "ts_ns": 1009284973, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 450, "ppid": 0, "ts_ns": 1067357063, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 450, "ppid": 0, "ts_ns": 1078880072, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 450, "ppid": 0, "ts_ns": 1081605911, "uid": 65534}
+{"arg": 524482, "comm": "python3", "kind": "open", "path": "/tmp/tmpoy1nox4t.json", "pid": 450, "ppid": 0, "ts_ns": 1110631943, "uid": 65534}
+{"comm": "sort", "kind": "exec", "path": "/usr/bin/sort", "pid": 451, "ppid": 450, "ts_ns": 1115375996, "uid": 65534}
+{"arg": 524288, "comm": "sort", "kind": "open", "path": "/etc/ld.so.cache", "pid": 451, "ppid": 450, "ts_ns": 1116097927, "uid": 65534}
+{"arg": 524288, "comm": "sort", "kind": "open", "path": "/etc/passwd", "pid": 451, "ppid": 450, "ts_ns": 1123626947, "uid": 65534}
+{"comm": "sort", "kind": "exit", "pid": 451, "ppid": 450, "ts_ns": 1124791861, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 450, "ppid": 0, "ts_ns": 1130115032, "uid": 65534}

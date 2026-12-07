@@ -1,0 +1,35 @@
+# benign look-alike 'build_in_tmp'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 455, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 455, "ppid": 0, "ts_ns": 1000921965, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 455, "ppid": 0, "ts_ns": 1009693861, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 455, "ppid": 0, "ts_ns": 1067077875, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 455, "ppid": 0, "ts_ns": 1078897953, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 455, "ppid": 0, "ts_ns": 1081809998, "uid": 65534}
+{"arg": 524865, "comm": "python3", "kind": "open", "path": "/tmp/build-37dmgv35/hello.c", "pid": 455, "ppid": 0, "ts_ns": 1110025883, "uid": 65534}
+{"comm": "cc", "kind": "exec", "path": "/usr/bin/cc", "pid": 456, "ppid": 455, "ts_ns": 1113987923, "uid": 65534}
+{"arg": 524288, "comm": "cc", "kind": "open", "path": "/etc/ld.so.cache", "pid": 456, "ppid": 455, "ts_ns": 1114766836, "uid": 65534}
+{"arg": 194, "comm": "cc", "kind": "open", "path": "/tmp/ccCivC9V.s", "pid": 456, "ppid": 455, "ts_ns": 1120762825, "uid": 65534}
+{"comm": "cc1", "kind": "exec", "path": "/usr/libexec/gcc/x86_64-linux-gnu/13/cc1", "pid": 457, "ppid": 456, "ts_ns": 1121321917, "uid": 65534}
+{"arg": 524288, "comm": "cc1", "kind": "open", "path": "/etc/ld.so.cache", "pid": 457, "ppid": 456, "ts_ns": 1122066975, "uid": 65534}
+{"arg": 577, "comm": "cc1", "kind": "open", "path": "/tmp/ccCivC9V.s", "pid": 457, "ppid": 456, "ts_ns": 1134778976, "uid": 65534}
+{"comm": "cc1", "kind": "exit", "pid": 457, "ppid": 456, "ts_ns": 1141507864, "uid": 65534}
+{"arg": 194, "comm": "cc", "kind": "open", "path": "/tmp/ccTy3W8a.o", "pid": 456, "ppid": 455, "ts_ns": 1141554832, "uid": 65534}
+{"comm": "as", "kind": "exec", "path": "/usr/bin/as", "pid": 458, "ppid": 456, "ts_ns": 1141988993, "uid": 65534}
+{"arg": 524288, "comm": "as", "kind": "open", "path": "/etc/ld.so.cache", "pid": 458, "ppid": 456, "ts_ns": 1142713785, "uid": 65534}
+{"arg": 578, "comm": "as", "kind": "open", "path": "/tmp/ccTy3W8a.o", "pid": 458, "ppid": 456, "ts_ns": 1148579836, "uid": 65534}
+{"comm": "as", "kind": "exit", "pid": 458, "ppid": 456, "ts_ns": 1151566982, "uid": 65534}
+{"arg": 194, "comm": "cc", "kind": "open", "path": "/tmp/ccWbS9AM.res", "pid": 456, "ppid": 455, "ts_ns": 1153108835, "uid": 65534}
+{"comm": "collect2", "kind": "exec", "path": "/usr/libexec/gcc/x86_64-linux-gnu/13/collect2", "pid": 459, "ppid": 456, "ts_ns": 1155372858, "uid": 65534}
+{"arg": 524288, "comm": "collect2", "kind": "open", "path": "/etc/ld.so.cache", "pid": 459, "ppid": 456, "ts_ns": 1156130791, "uid": 65534}
+{"arg": 194, "comm": "collect2", "kind": "open", "path": "/tmp/cciLywmJ.cdtor.c", "pid": 459, "ppid": 456, "ts_ns": 1162344933, "uid": 65534}
+{"arg": 194, "comm": "collect2", "kind": "open", "path": "/tmp/cckbce8U.cdtor.o", "pid": 459, "ppid": 456, "ts_ns": 1162467003, "uid": 65534}
+{"comm": "ld", "kind": "exec", "path": "/usr/bin/ld", "pid": 460, "ppid": 459, "ts_ns": 1162959814, "uid": 65534}
+{"arg": 524288, "comm": "ld", "kind": "open", "path": "/etc/ld.so.cache", "pid": 460, "ppid": 459, "ts_ns": 1163698912, "uid": 65534}
+{"arg": 578, "comm": "ld", "kind": "open", "path": "/tmp/build-37dmgv35/hello", "pid": 460, "ppid": 459, "ts_ns": 1172760963, "uid": 65534}
+{"comm": "ld", "kind": "exit", "pid": 460, "ppid": 459, "ts_ns": 1244107008, "uid": 65534}
+{"comm": "collect2", "kind": "exit", "pid": 459, "ppid": 456, "ts_ns": 1244537830, "uid": 65534}
+{"comm": "cc", "kind": "exit", "pid": 456, "ppid": 455, "ts_ns": 1245445967, "uid": 65534}
+{"comm": "hello", "kind": "exec", "path": "/tmp/build-37dmgv35/hello", "pid": 461, "ppid": 455, "ts_ns": 1246351957, "uid": 65534}
+{"arg": 524288, "comm": "hello", "kind": "open", "path": "/etc/ld.so.cache", "pid": 461, "ppid": 455, "ts_ns": 1247123003, "uid": 65534}
+{"comm": "hello", "kind": "exit", "pid": 461, "ppid": 455, "ts_ns": 1248552799, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 455, "ppid": 0, "ts_ns": 1256526947, "uid": 65534}

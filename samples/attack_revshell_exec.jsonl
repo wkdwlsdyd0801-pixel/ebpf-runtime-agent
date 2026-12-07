@@ -1,0 +1,12 @@
+# attack scenario 'revshell_exec' (expect RT102); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 433, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 433, "ppid": 0, "ts_ns": 1000958920, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 433, "ppid": 0, "ts_ns": 1009377003, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 433, "ppid": 0, "ts_ns": 1084162951, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 433, "ppid": 0, "ts_ns": 1098448038, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 433, "ppid": 0, "ts_ns": 1101768970, "uid": 65534}
+{"comm": "python3", "daddr": "127.0.0.1", "dport": 33317, "family": "inet", "kind": "connect", "pid": 435, "ppid": 433, "ts_ns": 1141407013, "uid": 65534}
+{"comm": "sh", "kind": "exec", "path": "/bin/sh", "pid": 435, "ppid": 433, "ts_ns": 1141777992, "uid": 65534}
+{"arg": 524288, "comm": "sh", "kind": "open", "path": "/etc/ld.so.cache", "pid": 435, "ppid": 433, "ts_ns": 1143329859, "uid": 65534}
+{"comm": "sh", "kind": "exit", "pid": 435, "ppid": 433, "ts_ns": 1145869017, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 433, "ppid": 0, "ts_ns": 1152570963, "uid": 65534}

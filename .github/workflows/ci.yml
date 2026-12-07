@@ -1,0 +1,113 @@
+# CI for ebpf-runtime-agent.
+# Kept as ci/ci.yml in the working copy; the upload script moves it to
+# .github/workflows/ci.yml before the first commit.
+#
+#   test  - unprivileged: pytest, JSON encoder self-test, `make repro` smoke.
+#   live  - root on a GitHub-hosted VM: build + really load the BPF program,
+#           run the safe local scenarios under it, measure eBPF overhead and
+#           run Falco side by side. Results are uploaded as artifacts; shared
+#           runners are noisy, so they are indicative and not committed.
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# Least privilege: the workflow only reads the repository.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned test dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Unit + replay tests (no root; loader tests compile jsonl.c with gcc)
+        run: python -m pytest -q
+      - name: JSON encoder self-test (forged comm, newlines, non-UTF-8)
+        run: make -f build.mk selftest && ./build/jsonl_selftest > /dev/null
+      - name: Reproduce non-root results (fast settings)
+        # Same scripts as `make -f build.mk repro`, scaled down for CI time.
+        run: |
+          python scripts/bench_accuracy.py --rounds 5
+          python scripts/bench_throughput.py
+          python scripts/falco_compare.py predict --variants --out build/falco_compare.csv
+          # Accuracy and coverage must not drift from the committed results.
+          diff results/falco_compare.csv build/falco_compare.csv
+
+  live:
+    runs-on: ubuntu-24.04
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install BPF toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            clang llvm libbpf-dev libelf-dev zlib1g-dev pkg-config strace python3-pytest
+      - name: Build BPF object + libbpf loader
+        run: make -f build.mk
+      - name: Loader tests incl. BPF compile check (now that clang + libbpf exist)
+        run: python3 -m pytest -q tests/test_loader.py
+
+      - name: Real load - capture the safe scenarios through the kernel sensor
+        # The loader needs root; the scenarios run as the unprivileged runner
+        # user and refuse root themselves. Everything stays on 127.0.0.1.
+        run: |
+          sudo ./build/rtagent_loader -d 30 -o build/live.jsonl 2> build/live_loader.log &
+          sleep 3
+          python3 scripts/scenarios.py all
+          wait
+          cat build/live_loader.log
+          python3 -m rtagent stats --lenient build/live.jsonl
+          python3 -m rtagent detect --lenient --json --lab-net 127.0.0.1/32 \
+            build/live.jsonl > build/live_alerts.jsonl || true
+          # Hard check: the program loaded and produced events.
+          test -s build/live.jsonl
+          # Soft check: which rules fired through the real sensor (summary only).
+          python3 - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          rules = sorted({json.loads(l)["rule_id"] for l in open("build/live_alerts.jsonl") if l.strip()})
+          print(f"### Live eBPF capture\nrules fired: {len(rules)}/8 - {', '.join(rules) or 'none'}")
+          EOF
+
+      - name: Per-syscall overhead with the eBPF sensor
+        run: sudo python3 scripts/bench_overhead.py --sensors none,ebpf -o build/bench_overhead_ebpf.csv
+
+      - name: Install Falco (modern eBPF driver, no kernel module)
+        continue-on-error: true
+        run: |
+          curl -fsSL https://falco.org/repo/falcosecurity-packages.asc \
+            | sudo gpg --dearmor -o /usr/share/keyrings/falco-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/falco-archive-keyring.gpg] https://download.falco.org/packages/deb stable main" \
+            | sudo tee /etc/apt/sources.list.d/falcosecurity.list
+          sudo apt-get update
+          sudo FALCO_FRONTEND=noninteractive FALCO_DRIVER_CHOICE=modern_ebpf apt-get install -y falco
+          sudo systemctl stop 'falco*' || true   # the harness starts its own instance
+      - name: Live rtagent vs Falco time-to-alert
+        # External dependency: a Falco packaging change must not hide the
+        # rest of the results, so this step reports but never fails the job.
+        continue-on-error: true
+        run: |
+          sudo python3 scripts/falco_compare.py run --user runner --out build/falco_run \
+            --falco-arg=-o --falco-arg=engine.kind=modern_ebpf
+          cat build/falco_run/falco_measured.csv
+
+      - name: Upload live results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-results
+          path: |
+            build/live.jsonl
+            build/live_alerts.jsonl
+            build/live_loader.log
+            build/bench_overhead_ebpf.csv
+            build/falco_run/
+          if-no-files-found: warn

@@ -1,0 +1,20 @@
+# benign look-alike 'shell_pipeline'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 471, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 471, "ppid": 0, "ts_ns": 1000937939, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 471, "ppid": 0, "ts_ns": 1009109974, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 471, "ppid": 0, "ts_ns": 1068825006, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 471, "ppid": 0, "ts_ns": 1080623865, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 471, "ppid": 0, "ts_ns": 1083375931, "uid": 65534}
+{"comm": "bash", "kind": "exec", "path": "/usr/bin/bash", "pid": 472, "ppid": 471, "ts_ns": 1115211964, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/ld.so.cache", "pid": 472, "ppid": 471, "ts_ns": 1115969896, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/nsswitch.conf", "pid": 472, "ppid": 471, "ts_ns": 1124181032, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/passwd", "pid": 472, "ppid": 471, "ts_ns": 1124475956, "uid": 65534}
+{"arg": 0, "comm": "bash", "kind": "open", "path": "/etc/bash.bashrc", "pid": 472, "ppid": 471, "ts_ns": 1125281811, "uid": 65534}
+{"comm": "sh", "kind": "exec", "path": "/usr/bin/sh", "pid": 473, "ppid": 472, "ts_ns": 1128400803, "uid": 65534}
+{"arg": 524288, "comm": "sh", "kind": "open", "path": "/etc/ld.so.cache", "pid": 473, "ppid": 472, "ts_ns": 1129328966, "uid": 65534}
+{"comm": "wc", "kind": "exec", "path": "/usr/bin/wc", "pid": 474, "ppid": 472, "ts_ns": 1129539013, "uid": 65534}
+{"comm": "sh", "kind": "exit", "pid": 473, "ppid": 472, "ts_ns": 1129917860, "uid": 65534}
+{"arg": 524288, "comm": "wc", "kind": "open", "path": "/etc/ld.so.cache", "pid": 474, "ppid": 472, "ts_ns": 1130292892, "uid": 65534}
+{"comm": "wc", "kind": "exit", "pid": 474, "ppid": 472, "ts_ns": 1136246920, "uid": 65534}
+{"comm": "bash", "kind": "exit", "pid": 472, "ppid": 471, "ts_ns": 1136885881, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 471, "ppid": 0, "ts_ns": 1142597914, "uid": 65534}

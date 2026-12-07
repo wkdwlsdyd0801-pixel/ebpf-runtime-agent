@@ -1,0 +1,15 @@
+# attack scenario 'revshell_bash' (expect RT102); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 427, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 427, "ppid": 0, "ts_ns": 1000920773, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 427, "ppid": 0, "ts_ns": 1009091854, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 427, "ppid": 0, "ts_ns": 1066831827, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 427, "ppid": 0, "ts_ns": 1079132795, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 427, "ppid": 0, "ts_ns": 1082167864, "uid": 65534}
+{"comm": "bash", "kind": "exec", "path": "/usr/bin/bash", "pid": 429, "ppid": 427, "ts_ns": 1121586800, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/ld.so.cache", "pid": 429, "ppid": 427, "ts_ns": 1122371912, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/nsswitch.conf", "pid": 429, "ppid": 427, "ts_ns": 1130964994, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/passwd", "pid": 429, "ppid": 427, "ts_ns": 1131281853, "uid": 65534}
+{"arg": 0, "comm": "bash", "kind": "open", "path": "/etc/bash.bashrc", "pid": 429, "ppid": 427, "ts_ns": 1132185936, "uid": 65534}
+{"comm": "bash", "daddr": "127.0.0.1", "dport": 48783, "family": "inet", "kind": "connect", "pid": 429, "ppid": 427, "ts_ns": 1133502960, "uid": 65534}
+{"comm": "bash", "kind": "exit", "pid": 429, "ppid": 427, "ts_ns": 1134341955, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 427, "ppid": 0, "ts_ns": 1140109777, "uid": 65534}

@@ -1,0 +1,12 @@
+# attack scenario 'drop_exec' (expect RT101); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 422, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 422, "ppid": 0, "ts_ns": 1001240969, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 422, "ppid": 0, "ts_ns": 1011286974, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 422, "ppid": 0, "ts_ns": 1075656891, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 422, "ppid": 0, "ts_ns": 1087631941, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 422, "ppid": 0, "ts_ns": 1090505838, "uid": 65534}
+{"arg": 524865, "comm": "python3", "kind": "open", "path": "/tmp/rtagent-lab-oemg0y7i/stage2.sh", "pid": 422, "ppid": 0, "ts_ns": 1123085976, "uid": 65534}
+{"comm": "stage2.sh", "kind": "exec", "path": "/tmp/rtagent-lab-oemg0y7i/stage2.sh", "pid": 423, "ppid": 422, "ts_ns": 1124410868, "uid": 65534}
+{"arg": 524288, "comm": "stage2.sh", "kind": "open", "path": "/etc/ld.so.cache", "pid": 423, "ppid": 422, "ts_ns": 1125288010, "uid": 65534}
+{"comm": "stage2.sh", "kind": "exit", "pid": 423, "ppid": 422, "ts_ns": 1127995014, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 422, "ppid": 0, "ts_ns": 1135582924, "uid": 65534}

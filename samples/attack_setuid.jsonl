@@ -1,0 +1,9 @@
+# attack scenario 'setuid' (expect RT005); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 418, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 418, "ppid": 0, "ts_ns": 1001007795, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 418, "ppid": 0, "ts_ns": 1009815931, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 418, "ppid": 0, "ts_ns": 1081585884, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 418, "ppid": 0, "ts_ns": 1097134829, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 418, "ppid": 0, "ts_ns": 1100919962, "uid": 65534}
+{"arg": 0, "comm": "python3", "kind": "setuid", "pid": 418, "ppid": 0, "ts_ns": 1140792847, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 418, "ppid": 0, "ts_ns": 1149617910, "uid": 65534}

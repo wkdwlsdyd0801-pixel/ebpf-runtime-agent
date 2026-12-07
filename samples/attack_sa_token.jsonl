@@ -1,0 +1,9 @@
+# attack scenario 'sa_token' (expect RT002); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 404, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 404, "ppid": 0, "ts_ns": 1001019955, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 404, "ppid": 0, "ts_ns": 1010933876, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 404, "ppid": 0, "ts_ns": 1078616858, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 404, "ppid": 0, "ts_ns": 1091063023, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 404, "ppid": 0, "ts_ns": 1094208002, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/var/run/secrets/kubernetes.io/serviceaccount/token", "pid": 404, "ppid": 0, "ts_ns": 1126986027, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 404, "ppid": 0, "ts_ns": 1133777857, "uid": 65534}

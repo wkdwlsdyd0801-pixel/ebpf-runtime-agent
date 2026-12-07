@@ -1,0 +1,9 @@
+# attack scenario 'ssh_key' (expect RT003); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 408, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 408, "ppid": 0, "ts_ns": 1000979900, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 408, "ppid": 0, "ts_ns": 1010070801, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 408, "ppid": 0, "ts_ns": 1080913782, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 408, "ppid": 0, "ts_ns": 1093849897, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 408, "ppid": 0, "ts_ns": 1096972942, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/root/.ssh/id_rsa", "pid": 408, "ppid": 0, "ts_ns": 1132266998, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 408, "ppid": 0, "ts_ns": 1140914917, "uid": 65534}

@@ -1,0 +1,8 @@
+# benign look-alike 'setuid_self'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 484, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 484, "ppid": 0, "ts_ns": 1001013994, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 484, "ppid": 0, "ts_ns": 1009649992, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 484, "ppid": 0, "ts_ns": 1080862999, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 484, "ppid": 0, "ts_ns": 1096697092, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 484, "ppid": 0, "ts_ns": 1100042105, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 484, "ppid": 0, "ts_ns": 1141138077, "uid": 65534}

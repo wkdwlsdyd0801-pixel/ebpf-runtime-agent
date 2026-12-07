@@ -1,0 +1,15 @@
+# benign look-alike 'local_socket_shell'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 465, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 465, "ppid": 0, "ts_ns": 1000935078, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 465, "ppid": 0, "ts_ns": 1009208202, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 465, "ppid": 0, "ts_ns": 1068488121, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 465, "ppid": 0, "ts_ns": 1080044985, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 465, "ppid": 0, "ts_ns": 1082795143, "uid": 65534}
+{"comm": "bash", "kind": "exec", "path": "/usr/bin/bash", "pid": 467, "ppid": 465, "ts_ns": 1117233992, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/ld.so.cache", "pid": 467, "ppid": 465, "ts_ns": 1118059158, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/nsswitch.conf", "pid": 467, "ppid": 465, "ts_ns": 1126188993, "uid": 65534}
+{"arg": 524288, "comm": "bash", "kind": "open", "path": "/etc/passwd", "pid": 467, "ppid": 465, "ts_ns": 1126481056, "uid": 65534}
+{"arg": 0, "comm": "bash", "kind": "open", "path": "/etc/bash.bashrc", "pid": 467, "ppid": 465, "ts_ns": 1127323151, "uid": 65534}
+{"comm": "bash", "daddr": "127.0.0.1", "dport": 56713, "family": "inet", "kind": "connect", "pid": 467, "ppid": 465, "ts_ns": 1128355026, "uid": 65534}
+{"comm": "bash", "kind": "exit", "pid": 467, "ppid": 465, "ts_ns": 1128727198, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 465, "ppid": 0, "ts_ns": 1135545015, "uid": 65534}

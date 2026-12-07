@@ -1,0 +1,9 @@
+sensor,op,iterations,repeats,median_ns_per_op,min_ns_per_op,max_ns_per_op,overhead_x
+none,open_skip,200000,5,1035.7,1022.7,1344.9,1.0
+none,open_emit,100000,5,760.4,745.9,774.8,1.0
+none,connect,50000,5,6636.1,5822.1,6987.5,1.0
+none,exec,1000,5,1049806.6,999320.5,1119116.9,1.0
+strace,open_skip,200000,5,108878.1,107239.9,110720.2,105.13
+strace,open_emit,100000,5,107108.3,104259.3,109101.7,140.86
+strace,connect,50000,5,175903.1,169140.9,185954.6,26.51
+strace,exec,1000,5,2938800.1,2839759.6,3160011.9,2.8

@@ -1,0 +1,10 @@
+scenario,rtagent_rule,technique,rtagent_detected,falco_counterpart,falco_host_stable,falco_host_all,falco_container_stable,falco_container_all,why
+shadow,RT001,T1003.008,yes,Read sensitive file untrusted,-,-,-,-,Read sensitive file untrusted: open_read needs fd.num>=0; the attempt failed (EACCES)
+sa_token,RT002,T1552.001,yes,-,-,-,-,-,no stable or incubating rule matches this file path
+ssh_key,RT003,T1552.004,yes,Read ssh information,-,-,-,-,Read ssh information: open_read needs fd.num>=0; the attempt failed (EACCES)
+ptrace,RT004,T1055.008,yes,PTRACE attached to process,PTRACE attached to process,PTRACE attached to process,PTRACE attached to process,PTRACE attached to process,PTRACE attached to process: ptrace_attach_or_injection (PTRACE_ATTACH)
+setuid,RT005,T1548.001,yes,Non sudo setuid,-,Non sudo setuid,-,Non sudo setuid,"Non sudo setuid: evt.type=setuid by non-root, proc.name not in known_setuid_binaries"
+drop_exec,RT101,T1105,yes,Drop and execute new binary in container; Execution from /dev/shm,-,-,Drop and execute new binary in container,Drop and execute new binary in container,Drop and execute new binary in container: requires container and proc.is_exe_upper_layer (host: no overlayfs) | Execution from /dev/shm: binary is not under /dev/shm (scenario uses /tmp) | Drop and execute new binary in container: container and proc.is_exe_upper_layer=true (/tmp on the overlay upper dir)
+revshell_bash,RT102,T1059.004,yes,Redirect STDOUT/STDIN to Network Connection in Container,-,-,-,-,"Redirect STDOUT/STDIN to Network Connection in Container: evt.rawres in (0,1,2) fails: socket dup'd to fd 3"
+revshell_exec,RT102,T1059.004,yes,Redirect STDOUT/STDIN to Network Connection in Container,-,-,Redirect STDOUT/STDIN to Network Connection in Container,Redirect STDOUT/STDIN to Network Connection in Container,Redirect STDOUT/STDIN to Network Connection in Container: requires container | Redirect STDOUT/STDIN to Network Connection in Container: dup of ipv4 socket onto fd 1 in a container
+service_shell,RT103,T1505.003,yes,Run shell untrusted,-,-,-,-,Run shell untrusted: ancestors gunicorn/python3 not in protected_shell_spawning_binaries

@@ -1,0 +1,17 @@
+# attack scenario 'ptrace' (expect RT004); recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 412, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 412, "ppid": 0, "ts_ns": 1001211882, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 412, "ppid": 0, "ts_ns": 1011353970, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 412, "ppid": 0, "ts_ns": 1080729961, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 412, "ppid": 0, "ts_ns": 1093704939, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 412, "ppid": 0, "ts_ns": 1097305059, "uid": 65534}
+{"comm": "ldconfig", "kind": "exec", "path": "/sbin/ldconfig", "pid": 413, "ppid": 412, "ts_ns": 1136213064, "uid": 65534}
+{"arg": 524288, "comm": "ldconfig", "kind": "open", "path": "/etc/ld.so.cache", "pid": 413, "ppid": 412, "ts_ns": 1136982918, "uid": 65534}
+{"comm": "ldconfig.real", "kind": "exec", "path": "/sbin/ldconfig.real", "pid": 413, "ppid": 412, "ts_ns": 1139833927, "uid": 65534}
+{"arg": 0, "comm": "ldconfig.real", "kind": "open", "path": "/etc/ld.so.cache", "pid": 413, "ppid": 412, "ts_ns": 1141314983, "uid": 65534}
+{"comm": "ldconfig.real", "kind": "exit", "pid": 413, "ppid": 412, "ts_ns": 1142711878, "uid": 65534}
+{"comm": "sleep", "kind": "exec", "path": "/usr/bin/sleep", "pid": 414, "ppid": 412, "ts_ns": 1147855043, "uid": 65534}
+{"arg": 16, "comm": "python3", "kind": "ptrace", "pid": 412, "ppid": 0, "target_pid": 414, "ts_ns": 1148010015, "uid": 65534}
+{"arg": 524288, "comm": "sleep", "kind": "open", "path": "/etc/ld.so.cache", "pid": 414, "ppid": 412, "ts_ns": 1148706913, "uid": 65534}
+{"comm": "sleep", "kind": "exit", "pid": 414, "ppid": 412, "ts_ns": 1148792028, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 412, "ppid": 0, "ts_ns": 1154721975, "uid": 65534}

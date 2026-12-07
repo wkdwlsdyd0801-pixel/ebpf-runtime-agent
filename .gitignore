@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.idea/
+.env
+*.o
+*.skel.h
+vmlinux.h
+core
+events.jsonl
+*.log

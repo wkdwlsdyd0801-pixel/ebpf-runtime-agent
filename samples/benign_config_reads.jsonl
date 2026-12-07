@@ -1,0 +1,21 @@
+# benign look-alike 'config_reads'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 445, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 445, "ppid": 0, "ts_ns": 1000939131, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 445, "ppid": 0, "ts_ns": 1009288073, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 445, "ppid": 0, "ts_ns": 1081980944, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 445, "ppid": 0, "ts_ns": 1093718052, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 445, "ppid": 0, "ts_ns": 1096386909, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/passwd", "pid": 445, "ppid": 0, "ts_ns": 1124567032, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/group", "pid": 445, "ppid": 0, "ts_ns": 1125026941, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/hosts", "pid": 445, "ppid": 0, "ts_ns": 1125512123, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/os-release", "pid": 445, "ppid": 0, "ts_ns": 1125945091, "uid": 65534}
+{"comm": "ls", "kind": "exec", "path": "/usr/bin/ls", "pid": 446, "ppid": 445, "ts_ns": 1130125999, "uid": 65534}
+{"arg": 524288, "comm": "ls", "kind": "open", "path": "/etc/ld.so.cache", "pid": 446, "ppid": 445, "ts_ns": 1130882978, "uid": 65534}
+{"arg": 524288, "comm": "ls", "kind": "open", "path": "/etc/nsswitch.conf", "pid": 446, "ppid": 445, "ts_ns": 1138345957, "uid": 65534}
+{"arg": 524288, "comm": "ls", "kind": "open", "path": "/etc/passwd", "pid": 446, "ppid": 445, "ts_ns": 1138642073, "uid": 65534}
+{"arg": 524288, "comm": "ls", "kind": "open", "path": "/etc/group", "pid": 446, "ppid": 445, "ts_ns": 1139199018, "uid": 65534}
+{"arg": 591872, "comm": "ls", "kind": "open", "path": "/etc/ssl", "pid": 446, "ppid": 445, "ts_ns": 1139523029, "uid": 65534}
+{"arg": 524288, "comm": "ls", "kind": "open", "path": "/etc/group", "pid": 446, "ppid": 445, "ts_ns": 1140001059, "uid": 65534}
+{"arg": 524288, "comm": "ls", "kind": "open", "path": "/etc/localtime", "pid": 446, "ppid": 445, "ts_ns": 1140725136, "uid": 65534}
+{"comm": "ls", "kind": "exit", "pid": 446, "ppid": 445, "ts_ns": 1141412973, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 445, "ppid": 0, "ts_ns": 1147858143, "uid": 65534}

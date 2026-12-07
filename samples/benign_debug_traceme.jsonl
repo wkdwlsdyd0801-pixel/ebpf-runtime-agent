@@ -1,0 +1,15 @@
+# benign look-alike 'debug_traceme'; recorded by scripts/record_samples.py
+{"comm": "python3", "kind": "exec", "path": "/usr/bin/python3", "pid": 478, "ppid": 0, "ts_ns": 1000000000, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 478, "ppid": 0, "ts_ns": 1001030922, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/localtime", "pid": 478, "ppid": 0, "ts_ns": 1009594917, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 478, "ppid": 0, "ts_ns": 1070266962, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 478, "ppid": 0, "ts_ns": 1084560871, "uid": 65534}
+{"arg": 524288, "comm": "python3", "kind": "open", "path": "/etc/ld.so.cache", "pid": 478, "ppid": 0, "ts_ns": 1087988853, "uid": 65534}
+{"comm": "ldconfig", "kind": "exec", "path": "/sbin/ldconfig", "pid": 479, "ppid": 478, "ts_ns": 1129801989, "uid": 65534}
+{"arg": 524288, "comm": "ldconfig", "kind": "open", "path": "/etc/ld.so.cache", "pid": 479, "ppid": 478, "ts_ns": 1130691767, "uid": 65534}
+{"comm": "ldconfig.real", "kind": "exec", "path": "/sbin/ldconfig.real", "pid": 479, "ppid": 478, "ts_ns": 1133721828, "uid": 65534}
+{"arg": 0, "comm": "ldconfig.real", "kind": "open", "path": "/etc/ld.so.cache", "pid": 479, "ppid": 478, "ts_ns": 1135603905, "uid": 65534}
+{"comm": "ldconfig.real", "kind": "exit", "pid": 479, "ppid": 478, "ts_ns": 1136977911, "uid": 65534}
+{"arg": -1, "comm": "python3", "kind": "ptrace", "pid": 480, "ppid": 478, "target_pid": 0, "ts_ns": 1139165878, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 480, "ppid": 478, "ts_ns": 1139517784, "uid": 65534}
+{"comm": "python3", "kind": "exit", "pid": 478, "ppid": 0, "ts_ns": 1147124767, "uid": 65534}
